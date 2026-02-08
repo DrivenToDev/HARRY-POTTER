@@ -1,0 +1,69 @@
+.first-row img,
+.second-row img,
+.third-row img {
+  width: 230px;
+  height: 200px;
+}
+.first-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #90e0ef;
+  background-color: #000814;
+  font-size: 20px;
+}
+/* .harryy,
+.grangerr,
+.ronn,
+.albuss,
+.siriuss,
+.hagridd,
+.dobbyy,
+.snapee,
+.madeyee {
+  border: 1px solid black;
+} */
+.second-row {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.third-row {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.heading {
+  top: 50px;
+  width: 900px;
+  height: 30px;
+  color: #90e0ef;
+  background-color: #000814;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #90e0ef;
+}
+.head {
+  display: flex;
+  justify-content: center;
+}
+body {
+  background-color: #caf0f8;
+}
+@media (max-width: 600px) {
+  .first-row img,
+  .second-row img,
+  .third-row img {
+    width: 130px;
+    height: 100px;
+  }
+}
